@@ -20,7 +20,8 @@ const CANALES = {
 const SOURCES = { historia: 'instagram' };
 
 const config = await (await fetch('config.json')).json();
-const downloads = (await window.claude?.use?.('downloads').catch(() => null)) ?? null;
+let downloads = null; // only needed when the studio runs as a Claude artifact
+window.claude?.use?.('downloads').then((d) => { downloads = d; }, () => {});
 
 let state;
 try { state = JSON.parse(localStorage.getItem(KEY)); } catch { /* storage unavailable */ }
