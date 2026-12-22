@@ -1,12 +1,12 @@
 # Content
 
-Finished content goes in `published/`, one file per piece, named `YYYY-MM-DD-short-title.md`.
-Start from [`template.md`](template.md).
+`published/` holds the articles shown on the website. `studio/` is the tool that prepares them.
 
-Ideas, drafts and the calendar stay private until they are ready.
+1. Write the article in the studio. Drafts stay in your browser.
+2. Pick a format, colour and photo, then download the image.
+3. Choose **Abrir en GitHub** and save. The article is now public in this repository.
+4. Rebuild and publish the website, and check that the page opens.
+5. Copy the caption for each channel. Its link leads to the article.
 
-1. **Idea**: who is it for, and what should they do next?
-2. **Draft**: write the main version once.
-3. **Check**: facts sourced, image rights and consent confirmed.
-4. **Publish**: adapt it for each channel.
-5. **Archive**: save the final text and links in `published/`.
+Changing an article's title changes its web address, so avoid it once the link has been shared.
+Topics are listed in `format.mjs`. Add one there and both the studio and website will use it.

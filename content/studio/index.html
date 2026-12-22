@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <title>Estudio de contenido Habitual</title>
+  <meta name="claude:search" content="Content studio for Habitual, a dry toilet brand. Write one article in Spanish, preview branded social images in deep green, lime or cream, copy captions with tracked website links, and export the article for the website.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logos/habitual.svg" alt="habitual" height="28">
+    <h1>Estudio de contenido</h1>
+    <label class="drafts"><span>Borrador</span><select id="borradores"></select></label>
+    <button class="button secondary" id="nuevo">Nuevo</button>
+    <button class="link" id="borrar">Eliminar</button>
+  </header>
+
+  <main>
+    <form id="form" autocomplete="off">
+      <h2>1. Escribí la nota</h2>
+      <label for="titulo">Título</label>
+      <input id="titulo" name="titulo" maxlength="110">
+      <label for="resumen">Resumen <small id="cuenta"></small></label>
+      <textarea id="resumen" name="resumen" rows="3"></textarea>
+      <div class="pair">
+        <div><label for="tema">Tema</label><select id="tema" name="tema"></select></div>
+        <div><label for="fecha">Fecha</label><input id="fecha" name="fecha" type="date"></div>
+      </div>
+      <label for="cuerpo">Texto completo para el sitio</label>
+      <textarea id="cuerpo" name="cuerpo" rows="16" aria-describedby="ayuda"></textarea>
+      <small id="ayuda">Usá ## para subtítulos, - para listas, **negrita** y [texto](https://enlace).</small>
+      <h3>Revisión</h3>
+      <ul id="revision" aria-live="polite"></ul>
+    </form>
+
+    <section class="images" aria-labelledby="t2">
+      <h2 id="t2">2. Elegí la imagen</h2>
+      <div class="options">
+        <fieldset id="formatos"><legend>Formato</legend></fieldset>
+        <fieldset id="colores"><legend>Color</legend></fieldset>
+      </div>
+      <div class="pair">
+        <div><label for="imagen">Foto</label><select id="imagen" name="imagen"></select></div>
+        <div><label for="subir">O usá una tuya</label><input id="subir" type="file" accept="image/png,image/jpeg,image/webp"></div>
+      </div>
+      <small>Tu foto se usa solo en esta imagen: no se guarda ni se suma a la nota.</small>
+      <canvas id="lienzo" role="img" aria-label="Vista previa de la imagen"></canvas>
+      <button class="button" id="png">Descargar imagen</button>
+    </section>
+
+    <section class="share" aria-labelledby="t3">
+      <h2 id="t3">3. Publicá y compartí</h2>
+      <h3>Primero, en el sitio</h3>
+      <p>La nota es el destino de todos los enlaces. GitHub la abre lista para guardar.</p>
+      <p class="row"><a class="button" id="publicar" target="_blank" rel="noopener">Abrir en GitHub</a> <button class="button secondary" id="copiar-nota">Copiar nota</button></p>
+      <p id="aviso" class="note"></p>
+      <h3>Después, en cada canal</h3>
+      <div id="canales"></div>
+    </section>
+  </main>
+  <p id="estado" role="status"></p>
+  <script type="module" src="studio.mjs"></script>
+</body>
+</html>

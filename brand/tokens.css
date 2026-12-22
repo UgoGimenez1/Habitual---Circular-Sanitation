@@ -1,0 +1,48 @@
+/* Habitual brand tokens, from the Habitual Design System (Manual de Identidad Visual).
+   Used by both the website and the content studio: change them here only. */
+@font-face { font-family: Poppins; font-weight: 400; font-display: swap; src: url("fonts/poppins-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-weight: 600; font-display: swap; src: url("fonts/poppins-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-weight: 700; font-display: swap; src: url("fonts/poppins-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  color-scheme: light;
+  --green: #004f3e;
+  --green-mid: #008264;
+  --green-light: #9be196;
+  --green-pale: #beffaa;
+  --olive: #505a3f;
+  --brown: #5f3c3c;
+  --cream: #ffe6b9;
+  --off-white: #f7f2e3;
+  --gray: #d1d1d1;
+  --ink: #1a1a1a;
+  --white: #ffffff;
+  --font: Poppins, system-ui, sans-serif;
+  --ease: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--off-white); color: var(--ink); font: 400 16px/1.6 var(--font); }
+h1, h2, h3 { margin: 0; color: var(--green); line-height: 1.2; font-weight: 600; text-wrap: balance; }
+h1 { font-weight: 700; line-height: 1.08; letter-spacing: -0.02em; }
+p { margin: 0; }
+a { color: var(--green); }
+a:hover { color: var(--green-mid); }
+:focus-visible { outline: 2px solid var(--green-mid); outline-offset: 2px; border-radius: 4px; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 24px;
+  border: 2px solid var(--green); border-radius: 999px; background: var(--green); color: var(--off-white);
+  font: 600 15px/1.2 var(--font); text-decoration: none; cursor: pointer; transition: background var(--ease), color var(--ease);
+}
+.button:hover { background: var(--green-mid); border-color: var(--green-mid); color: var(--off-white); }
+.button.secondary { background: transparent; color: var(--green); }
+.button.secondary:hover { background: var(--green); color: var(--off-white); }
+.button.light { background: var(--off-white); border-color: var(--off-white); color: var(--green); }
+.button.light:hover { background: var(--white); }
+.button:focus-visible { border-radius: 999px; }
+.tag {
+  display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--green-light); color: var(--green);
+  font: 600 13px/1.2 var(--font);
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }

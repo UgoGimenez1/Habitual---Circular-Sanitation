@@ -4,9 +4,20 @@ The public home of Habitual: our website, the Habitual Mini design, and the cont
 
 | Folder | What lives here |
 | --- | --- |
+| [`brand/`](brand/) | Logo, colours, type and photos shared by everything below |
 | [`website/`](website/) | The Habitual website |
 | [`habitual-mini/`](habitual-mini/) | Habitual Mini plans, parts list and build guide, once released |
-| [`content/`](content/) | Published articles, scripts and posts, plus the template for new ones |
+| [`content/`](content/) | Published articles and the content studio that makes them |
+
+## How it fits together
+
+One article is written in the studio. It becomes a page on the website, and its social images
+and captions all link back to that page.
+
+`studio → content/published/ → website ← tracked links from each social channel`
+
+To preview both, install [Node.js](https://nodejs.org) 20 or later and run `npm start`.
+Settings such as the web address and contact details are in `site.config.json`.
 
 ## Using our work
 

@@ -14,3 +14,6 @@ private/
 .DS_Store
 Thumbs.db
 node_modules/
+
+# Generated site and studio
+dist/
