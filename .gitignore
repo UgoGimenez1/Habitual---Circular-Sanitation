@@ -1,0 +1,16 @@
+# Private material: a safety net, not a place to store it
+private/
+.env
+.env.*
+*.key
+*.pem
+
+# Large raw media belongs in cloud storage
+*.mov
+*.mp4
+*.psd
+
+# System files
+.DS_Store
+Thumbs.db
+node_modules/
